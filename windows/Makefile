@@ -6,7 +6,7 @@ WIDTH ?= 1000
 HEIGHT ?= 700
 SECONDS ?= 15
 INTERVAL_MS ?= 120
-FIXED_TOP ?= 0
+FIXED_TOP ?= 370
 OUTPUT ?= dev-shot.png
 
 dev: shot
